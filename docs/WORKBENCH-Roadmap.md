@@ -131,7 +131,7 @@ The following records the 2026-11-12 setup approach, not a command to rerun prov
 Inspected 2026-11-12: `sunstriker2009/sun-repo-template` is an enabled template; `sun-repo-bootstrap` operates on existing repos. It does not create repos. Template generation does not copy rulesets, secrets, environment approvals or CI history.
 
 1. Completed: `sunstriker2009/sun-workbench` exists with template files, public visibility and `main`. Retain the selected visibility. The following is the reference adoption procedure; audit existing protections before any further apply.
-2. Wait for `repository-validation` on main; open the architecture documentation PR so PR-only `conventional-title` runs. Keep it open for bootstrap discovery.
+2. Wait for `repository-validation` on main and on the architecture documentation PR. Keep that PR open for bootstrap discovery.
 3. Scope existing `SUN_REPO_ADMIN_TOKEN` to the new target and verify provisioning environments. Never paste tokens into chat or commits.
 4. Use the existing workflow with the exact inputs below, plan → apply → verify. Apply may wait for the existing administration environment reviewer.
 
@@ -140,7 +140,7 @@ Inspected 2026-11-12: `sunstriker2009/sun-repo-template` is an enabled template;
 | Workflow/ref | `sun-repo-bootstrap/.github/workflows/provision.yml`, `main` |
 | repository | `sunstriker2009/sun-workbench` |
 | operation | `plan`, then `apply`, then `verify` |
-| required_checks | `repository-validation,conventional-title` after checking actual emitted names |
+| required_checks | `repository-validation` after checking actual emitted names |
 | confirm_repository | `sunstriker2009/sun-workbench` for apply |
 
 5. Verify squash only, auto-merge/delete branches, PR protection, strict checks, resolved conversations and no routine bypass. Use a failing PR to verify merge blocking before repairing it.

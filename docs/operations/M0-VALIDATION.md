@@ -69,3 +69,6 @@ The GitHub connection has read capability for rules but no repository-administra
 The optional Windows workflow remains manual-only, with a 12-minute timeout and seven-day artifacts. The preview requires a successful package and host tests; failed desktop smoke also produces diagnostics and keeps the workflow failed. No scheduled jobs, publishing or OS matrix are added. Standard PR backend validation includes one Linux self-contained host publish/test; full builds still do not repeat on main.
 
 See [local development](LOCAL-DEVELOPMENT.md). M1 persistence is implemented as a first slice; remaining organizer work and the outstanding M0 gates remain open.
+
+
+Workflow simplification follow-up: `conventional-title` is retired after the targeted ruleset migration. `repository-validation` remains required and continues to enforce the application-job dependencies described above. The two-context statement records the original M0 setup.
